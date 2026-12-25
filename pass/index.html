@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Would you pass? A road test by Madame Manual</title><meta name="description" content="Twenty moments on Ontario roads. Three minutes. Madame marks you.">
+<meta name="theme-color" content="#2a030a"><meta property="og:type" content="website"><meta property="og:title" content="Would you pass?"><meta property="og:description" content="Twenty moments on Ontario roads. Three minutes. Madame marks you."><meta property="og:url" content="https://mm.damora.ca/pass/"><meta property="og:image" content="https://mm.damora.ca/pass/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A dusk street through a windshield, with the words Would you pass?"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Would you pass?">
+<link rel="preload" href="assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=8203d4fb">
+</head>
+<body data-s="start">
+<main id="game">
+<div class="view"><canvas id="road" aria-hidden="true"></canvas>
+<div class="hud"><p class="count"><b>1</b><span>/20</span></p></div><ol class="pips" aria-hidden="true"></ol>
+<p class="hint" aria-live="polite"></p><p class="toast" role="status"><b></b><span></span></p></div>
+<button class="snd" aria-label="Turn sound off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="w" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9.5l5 5m0-5l-5 5"/></svg></button>
+<div class="panel">
+ <div class="pedals"><button class="ped brake" data-k="brake"><i></i><b>Brake<kbd>↓</kbd></b></button><p class="kmh"><b>0</b><span>km/h</span></p><button class="ped gas" data-k="gas"><i></i><b>Gas<kbd>↑</kbd></b></button></div>
+ <div class="ask" hidden><h2 class="q"></h2><div class="gate"><button data-a="1"></button><button data-a="2"></button>
+  <svg viewBox="-5.2 -6.6 10.4 13.2" aria-hidden="true"><rect x="-5" y="-6.4" width="10" height="12.8" rx="1.1" class="plate"/><path d="M-2-3.7V3.7M2-3.7V3.7M-2 0H2" class="slot"/><g class="nums"><text x="-3.9" y="-3">1</text><text x="-3.9" y="4.2">2</text><text x="3.9" y="-3">3</text><text x="3.9" y="4.2">4</text></g><image class="gi" x="-5.2" y="-6.6" width="10.4" height="13.2"/><g class="knob"><ellipse class="ks" cx=".2" cy=".55" rx="1.7" ry="1.65"/><image class="ki" x="-1.7" y="-1.7" width="3.4" height="3.4"/><circle r="2.400" fill="transparent"/><circle r="1.450" class="ball"/><image class="mk" x="-1" y="-1.05" width="2" height="2"/></g></svg>
+  <button data-a="3"></button><button data-a="4"></button></div></div>
+ <div class="note" hidden role="status"><p class="word"></p><p class="line"></p><p class="rule"></p><p class="law"></p><button class="btn go"></button></div>
+</div>
+<section class="start sheet"><a class="logo"><img alt=""></a><div class="mid"><h1></h1><p class="sub"></p><p class="pass"></p></div><div class="doors"></div><p class="tiny"></p></section>
+<section class="end sheet" hidden><div class="in"><p class="mark"><b></b><span>/20</span></p><h1></h1><p class="say"></p><p class="seen"></p><div class="acts"><button class="btn again"></button><button class="btn line share"></button></div>
+ <form novalidate><h2></h2><p class="lead"></p><fieldset class="age"><legend></legend><div class="opts"></div></fieldset><p class="young" hidden></p><div class="rest" hidden></div></form>
+ <div class="done" hidden><h2></h2><p></p><dl></dl><a class="btn cta"></a></div>
+ <h2 class="rt"></h2><ol class="review"></ol><p class="tiny fine"></p></div></section>
+</main>
+<script src="seed.js?v=8203d4fb"></script><script src="round.js?v=8203d4fb"></script><script src="scene.js?v=8203d4fb"></script><script src="game.js?v=8203d4fb"></script>
+</body></html>
